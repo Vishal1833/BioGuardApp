@@ -1,0 +1,16 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_bg"
+    android:padding="15dp">
+
+    <ImageView
+        android:id="@+id/widget_button"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:src="@android:drawable/ic_lock_power_off"
+        android:layout_centerInParent="true"
+        android:scaleType="fitCenter"
+        android:tint="#00E676" />
+
+</RelativeLayout>

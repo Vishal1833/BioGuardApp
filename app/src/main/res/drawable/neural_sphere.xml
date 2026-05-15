@@ -1,0 +1,20 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="240dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <!-- Sphere Outline -->
+    <path
+        android:strokeWidth="1"
+        android:strokeColor="#1AFFFB"
+        android:pathData="M50,50m-45,0a45,45 0,1 1,90 0a45,45 0,1 1,-90 0"/>
+    <!-- Internal Grid Lines -->
+    <path
+        android:strokeWidth="0.5"
+        android:strokeColor="#331AFFFB"
+        android:pathData="M5,50h90 M50,5v90 M18,18l64,64 M18,82l64,-64"/>
+    <!-- Data Points -->
+    <path
+        android:fillColor="#00FFFF"
+        android:pathData="M20,20h2v2h-2z M80,80h2v2h-2z M20,80h2v2h-2z M80,20h2v2h-2z M50,10h2v2h-2z M50,90h2v2h-2z"/>
+</vector>
